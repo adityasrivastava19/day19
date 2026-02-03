@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Notes - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container dashboard-container">
+        <div class="header">
+            <h1>My Notes</h1>
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <span id="userDisplay" style="color: var(--text-secondary);"></span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Create New Note</h2>
+            <form id="noteForm">
+                <div class="form-group">
+                    <textarea id="noteContent" placeholder="Write something secure..." required></textarea>
+                </div>
+                <button type="submit">Save Note</button>
+            </form>
+        </div>
+
+        <div id="notesList" class="notes-list">
+        </div>
+    </div>
+    <script src="app.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            initDashboard();
+        });
+    </script>
+</body>
+
+</html>
